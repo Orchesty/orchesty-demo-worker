@@ -19,6 +19,11 @@
   "overrides": {
     "@orchesty/nodejs-sdk": "$@orchesty/nodejs-sdk"
   },
+  "allowScripts": {
+    "@parcel/watcher": false,
+    "protobufjs": true,
+    "unrs-resolver": true
+  },
   "devDependencies": {
     "@hanaboso/eslint-plugin": "^2.0.0",
     "@orchesty/nodejs-ai": "^1.1.0",
