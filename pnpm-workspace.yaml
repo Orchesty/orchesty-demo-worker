@@ -1,9 +1,13 @@
 overrides:
-  eslint: ^10.8.0
-  '@orchesty/nodejs-sdk': ^5.0.13
+  '@orchesty/nodejs-sdk': ^5.0.18
 
 allowBuilds:
+  '@parcel/watcher': false
   protobufjs: true
   unrs-resolver: true
 
-confirmModulesPurge: false
+minimumReleaseAgeExclude:
+  - '@hanaboso/*'
+  - '@orchesty/*'
+
+yes: true
